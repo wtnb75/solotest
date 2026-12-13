@@ -1,0 +1,5 @@
+[docs]
+language = "en"
+
+[commands]
+test = "uv run --with pytest pytest -q"
